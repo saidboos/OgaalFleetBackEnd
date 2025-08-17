@@ -6,7 +6,6 @@ import lombok.Data;
 
 @Entity
 @Data
-@Table(name = "person")
 public class Person {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
