@@ -4,9 +4,7 @@ package com.example.demo.controller;
 import com.example.demo.Person;
 import com.example.demo.PersonRepo;
 import com.example.demo.response.CommonRes;
-import lombok.AllArgsConstructor;
 import lombok.RequiredArgsConstructor;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Sort;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -49,8 +47,6 @@ public class PersonController {
                 existingPerson.setName(person.getName());
             if (person.getEmail() != null)
                 existingPerson.setEmail(person.getEmail());
-
-            String b = "";
             return ResponseEntity.ok(personRepo.save(existingPerson));
         } else {
             return null;
