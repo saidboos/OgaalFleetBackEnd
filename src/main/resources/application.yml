@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: DemoApp
+  datasource:
+    url: jdbc:postgresql://localhost:5432/DemoDB
+    username: postgres
+    password: Barasho@123
+  jpa:
+    hibernate:
+      ddl-auto: update
